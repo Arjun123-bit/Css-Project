@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZooTrack</title>
+
+    <style>
+        #full {
+            position: relative;
+            left: 200px;
+        }
+ 
+
+        #fixed :hover {
+            box-shadow: 10px 10px rgb(0, 128, 119);
+            transform: rotate(1deg);
+        }
+
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(170, 255, 0);
+            margin: 0;
+            padding-top: 100px;
+        }
+
+        #fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        header {
+            position: relative;
+            background-color: green;
+            min-height: 90px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header>div {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        a {
+            margin: 10px;
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="fixed">
+        <header>
+
+            <h1>🐾ZooTrack</h1>
+
+            <div>
+                <nav>
+                    <a href="#lion">Lion</a>
+                    <a href="#snowl">Snow Leopard</a>
+                    <a href="#panda">Panda</a>
+                    <a href="#golde">Golden Eagle</a>
+                    <a href="#gtp">Green Tree Python</a>
+                </nav>
+            </div>
+        </header>
+    </div>
+    <div id="full">
+      <img src="images.jpeg" alt=" A Tiger Walking">
+    </div>
+    
+    
+
+</body>
+
+</html>
